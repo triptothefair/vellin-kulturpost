@@ -21,7 +21,7 @@ header nav>div a{display:flex;align-items:baseline;gap:.5em;white-space:nowrap;m
 header b{font-size:15px;letter-spacing:-.025em}
 header nav span{font-size:12px}
 header nav svg:not(.stamp){width:21px;stroke-width:1.9}
-header nav>div a:hover,.other a:hover,footer a:hover,.line a:hover,.toc a:hover,summary:hover,.subjects a:hover{color:var(--red);text-decoration:underline}
+header nav>div a:hover,.other a:hover,footer a:hover,.toc a:hover,summary:hover,.subjects a:hover{color:var(--red);text-decoration:underline}
 .hero{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#f6f1df}
 .intro{display:flex;align-items:center;flex-direction:column;text-align:center;justify-content:center;padding:clamp(58px,5.1vw,120px) 5vw;min-height:clamp(555px,47vw,880px)}
 .meta,.number,time,.controls output,.toc h3,summary b,aside b,.subjects b{font:600 13px/1.3 var(--mono);letter-spacing:.055em;text-transform:uppercase}
@@ -48,7 +48,7 @@ h1.wide{font-size:clamp(50px,6.7vw,130px);line-height:.97;text-wrap:balance}
 .zoom{position:relative;display:grid;place-items:center;cursor:zoom-in}
 .zoom img{display:block;width:100%;height:auto}
 .gallery img{height:100%;object-fit:cover}
-.botanical .gallery figure:first-child img{transform:scale(1.71);transform-origin:50% 32%}
+.gallery img[src="atkins.jpg"]{transform:scale(1.23);transform-origin:50% 46%}
 .gallery figcaption{position:absolute;left:0;bottom:0;padding:52px 74px 23px 178px;width:100%;text-align:right;color:white;background:linear-gradient(transparent,#251507a6);font:italic 16px/1.25 var(--serif);pointer-events:none}
 .gallery figcaption span{display:none}
 .gallery figcaption a{pointer-events:auto;text-decoration:none}
@@ -93,15 +93,15 @@ details[open]>summary::after{content:'−'}
 #ressorts summary strong{font-size:clamp(24px,3.4vw,66px);letter-spacing:-.055em;display:inline-block;width:32%;line-height:1.1}
 #ressorts summary span{font-size:15px}
 .subjects{margin:0 0 40px 16%;border-color:var(--rule)}
-.subjects a,.line{display:grid;grid-template-columns:170px 1fr 32px;align-items:baseline;gap:20px;padding:20px 0;border-bottom:1px solid var(--rule)}
-.subjects b,.line a{color:var(--red)}
+.subjects a{display:grid;grid-template-columns:170px 1fr 32px;align-items:baseline;gap:20px;padding:20px 0;border-bottom:1px solid var(--rule)}
+.subjects b,
 .about{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .about p{line-height:2;margin:0 0 1em;max-width:38em}
 footer{border-top:1px solid var(--ink);padding-block:40px;font-size:14px}
 footer .brand{text-align:left;font-size:22px}
 footer .brand small{font-size:11px}
-.line{grid-template-columns:125px 1fr;border-top:1px solid var(--rule);border-bottom:0}
-.line a{font-weight:700}
+
+
 .credits{font-size:14px}
 .credits p{margin-bottom:20px}
 .credits a,.external,aside a,figcaption a{text-decoration:underline}
@@ -114,7 +114,11 @@ footer .brand small{font-size:11px}
 .stories summary b{color:var(--red)}
 .stories h3{font:600 clamp(24px,2.6vw,49px)/1.45 var(--serif);margin:12px 0}
 .stories summary span{font-size:15px}
-article{max-width:38em;font:normal clamp(18px,1.4vw,22px)/2 var(--serif);padding:15px 0 50px}
+article{max-width:37em;font:300 clamp(18px,1.4vw,22px)/1.95 "PingFang SC","Microsoft YaHei Light","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC","Noto Sans SC","Segoe UI",sans-serif;letter-spacing:.015em;overflow-wrap:anywhere;padding:15px 0 50px}
+article h4{margin:2.1em 0 .85em;font:500 1.1em/1.6 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--red)}
+.stories{min-width:0}
+.toc{max-height:calc(100vh - 60px);overflow:auto}
+@media(max-width:800px){.toc{max-height:none}}
 article p{margin-bottom:1.4em}
 article figure,aside{margin:2em auto}
 article img{max-height:85vh;object-fit:contain;background:#eee8db}
@@ -198,15 +202,15 @@ body:has(dialog[open]){overflow:hidden}
  #ressorts summary span{font-size:13px}
  .subjects a{grid-template-columns:1fr 20px;gap:6px}
  .subjects b{grid-column:1/-1}
- .subjects span,.line{font-size:15px}
- .line{grid-template-columns:80px 1fr;gap:8px}
+ .subjects span,
+ 
  .explain{font-size:14px}
  footer .brand{font-size:18px}
  footer .brand small{font-size:10px;letter-spacing:.09em}
  footer{font-size:12px}
  .other{font-size:14px}
  .reading{margin-top:45px}
- article{line-height:1.95}
+ article{font-size:17px;line-height:1.95}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{header nav>div,.cta,.toc,button,.zoom>span,footer,iframe{display:none!important}.hero,.reading{display:block}.gallery{height:50vh}.intro{min-height:0}.stamp{display:none}}
