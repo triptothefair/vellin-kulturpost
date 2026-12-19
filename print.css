@@ -112,7 +112,7 @@ footer .brand small{font-size:11px}
 .toc a span{display:block;font-size:15px;color:var(--ink)}
 .stories summary{padding-block:30px}
 .stories summary b{color:var(--red)}
-.stories h3{font:600 clamp(24px,2.6vw,49px)/1.45 var(--serif);margin:12px 0}
+.stories h3{text-wrap:balance;font:600 clamp(24px,2.6vw,49px)/1.45 var(--serif);margin:12px 0}
 .stories summary span{font-size:15px}
 article{max-width:37em;font:300 clamp(18px,1.4vw,22px)/1.95 "PingFang SC","Microsoft YaHei Light","Microsoft YaHei","Noto Sans CJK SC","Source Han Sans SC","Noto Sans SC","Segoe UI",sans-serif;letter-spacing:.015em;overflow-wrap:anywhere;padding:15px 0 50px}
 article h4{margin:2.1em 0 .85em;font:500 1.1em/1.6 "PingFang SC","Microsoft YaHei",sans-serif;color:var(--red)}

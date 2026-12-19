@@ -15,7 +15,7 @@ writeFileSync(path,`<!doctype html>
 <html lang="zh-CN" id="top"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)} · VELLIN KULTURPOST</title><meta name="description" content="${esc(desc)}">
-<link rel="icon" href="mark.svg"><link rel="stylesheet" href="print.css?v=20261219-1"><script defer src="reader.js"></script>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="print.css?v=20261219-2"><script defer src="reader.js"></script>
 </head><body>${header}<main id="main">${body}</main>${footer}
 <dialog aria-label="作品全图"><button aria-label="关闭全图" autofocus>×</button><figure><img alt=""><figcaption></figcaption></figure></dialog>
 </body></html>`)
